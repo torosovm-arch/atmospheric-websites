@@ -1,0 +1,9 @@
+{
+  "name": "torosmediaworks",
+  "owner": { "name": "TorosMediaWorks" },
+  "description": "Website-building skills from TorosMediaWorks studio",
+  "plugins": [
+    { "name": "atmospheric-websites", "source": "./", "description": "Websites with their own atmosphere, from concept to launch" },
+    { "name": "atmospheric-websites-ru", "source": "./ru", "description": "Сайты с собственной атмосферой, от замысла до запуска" }
+  ]
+}

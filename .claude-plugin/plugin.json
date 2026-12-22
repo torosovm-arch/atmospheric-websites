@@ -1,0 +1,10 @@
+{
+  "name": "atmospheric-websites",
+  "displayName": "Atmospheric Websites",
+  "version": "1.0.0",
+  "description": "A method for building websites that feel like a place, not a template: concept, design, code, testing, launch.",
+  "author": { "name": "TorosMediaWorks", "url": "https://torosmediaworks.com" },
+  "homepage": "https://torosmediaworks.com",
+  "repository": "https://github.com/torosovm-arch/atmospheric-websites",
+  "license": "MIT"
+}

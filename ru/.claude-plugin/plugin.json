@@ -1,0 +1,10 @@
+{
+  "name": "atmospheric-websites-ru",
+  "displayName": "Atmospheric Websites (на русском)",
+  "version": "1.0.0",
+  "description": "Метод создания сайтов с собственной атмосферой: замысел, дизайн, код, проверка, запуск.",
+  "author": { "name": "TorosMediaWorks", "url": "https://torosmediaworks.com" },
+  "homepage": "https://torosmediaworks.com",
+  "repository": "https://github.com/torosovm-arch/atmospheric-websites",
+  "license": "MIT"
+}
