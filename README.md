@@ -13,7 +13,7 @@ A Claude skill from [TorosMediaWorks](https://torosmediaworks.com) for building 
 
 ## Install
 
-**Claude on the web or in the app.** Download `atmospheric-websites.skill` from Releases. Open https://claude.ai/plugins → Add → Upload plugin and choose the file. If it isn't accepted, rename `.skill` to `.zip`. Code execution must be turned on.
+**Claude on the web or in the app.** Download [atmospheric-websites.skill](https://github.com/torosovm-arch/atmospheric-websites/raw/main/downloads/atmospheric-websites.skill). Open https://claude.ai/plugins → Add → Upload plugin and choose the file. If it isn't accepted, rename `.skill` to `.zip`. Code execution must be turned on.
 
 **Claude Code.**
 ```

@@ -13,7 +13,7 @@
 
 ## Установка
 
-**Claude в браузере или приложении.** Скачайте `atmospheric-websites-ru.skill` из раздела Releases. Откройте https://claude.ai/plugins → Add → Upload plugin и выберите файл. Если он не принимается, переименуйте `.skill` в `.zip`. Выполнение кода должно быть включено.
+**Claude в браузере или приложении.** Скачайте [atmospheric-websites-ru.skill](https://github.com/torosovm-arch/atmospheric-websites/raw/main/downloads/atmospheric-websites-ru.skill). Откройте https://claude.ai/plugins → Add → Upload plugin и выберите файл. Если он не принимается, переименуйте `.skill` в `.zip`. Выполнение кода должно быть включено.
 
 **Claude Code.**
 ```
